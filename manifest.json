@@ -1,0 +1,9 @@
+{
+  "name": "Little Steps English",
+  "short_name": "Little Steps",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8faff",
+  "theme_color": "#f7c9d9",
+  "description": "English practice for ESL and international students"
+}
